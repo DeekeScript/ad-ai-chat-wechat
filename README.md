@@ -1,6 +1,6 @@
 # AI语音情感陪伴项目
 
-> 项目体验地址：https://chat.aiutter.cn
+> 项目体验地址【可以微信内分享，针对微信做了ui优化】：https://chat.aiutter.cn
 
 【已接入支付宝支付、支持微信裂变、Deepseek-v4对话大模型、火山引擎AI语音、短信注册登录】
 
